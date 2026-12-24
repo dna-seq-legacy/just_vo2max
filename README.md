@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This is a legacy repository.** It is archived and no longer maintained.
+> - For current repositories, go to [github.com/dna-seq](https://github.com/dna-seq).
+> - For the current major version of Just-DNA-Seq, use [just-dna-lite](https://github.com/dna-seq/just-dna-lite).
+
 # just_vo2max
 VO2 max postagregator for longevity report in oakvar.  It is a part of [Oakvar-Longevity](https://github.com/dna-seq/oakvar-longevity) module.
 
